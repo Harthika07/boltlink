@@ -92,8 +92,8 @@ User → BoltLink Frontend
 6. Added bonus features on top
 
 ## Video Demo
-[Add your Loom or YouTube link here]
-
+## Video Demo
+https://www.loom.com/share/b6fa2a122fbf49aab0815dd32a367c33
 ---
 This project is a part of a hackathon run by 
 https://katomaran.com
